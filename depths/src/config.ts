@@ -1,0 +1,57 @@
+// All tuning values in one place.
+export const CFG = {
+  // Loop
+  FIXED_DT: 1 / 60,
+  MAX_FRAME: 0.25,
+
+  // Player
+  PLAYER_SPEED: 7.2,
+  PLAYER_HP: 100,
+  PLAYER_RADIUS: 0.45,
+  DODGE_SPEED: 16,
+  DODGE_TIME: 0.32,
+  DODGE_IFRAMES: 0.34,
+  DODGE_COOLDOWN: 1.1,
+  COMBO_WINDOW: 0.65,
+  ATTACK_MOVE_SLOW: 0.35,
+  ABILITY_COOLDOWN: 5,
+
+  // Feedback
+  HITSTOP_HIT: 0.06,
+  HITSTOP_KILL: 0.09,
+  HITSTOP_PLAYER_HURT: 0.1,
+  SHAKE_HIT: 0.15,
+  SHAKE_HURT: 0.45,
+  SHAKE_BOSS: 0.8,
+
+  // Dungeon
+  ROOMS_MIN: 6,
+  ROOMS_MAX: 10,
+  ROOM_SIZE_MIN: 12,
+  ROOM_SIZE_MAX: 20,
+  CORRIDOR_W: 4,
+  BOSS_EVERY: 3,
+
+  // Scaling per floor
+  ENEMY_HP_SCALE: 0.22,
+  ENEMY_DMG_SCALE: 0.15,
+  ENEMY_COUNT_BASE: 3,
+  ENEMY_COUNT_PER_FLOOR: 0.7,
+  ENEMY_COUNT_CAP: 9,
+  EMBER_SCALE: 0.18,
+
+  // Economy
+  EMBER_MAGNET_BASE: 2.2,
+  SHOP_HEAL_COST: 30,
+  SHOP_BOON_COST: 55,
+  SHOP_WEAPON_COST: 45,
+
+  // Camera
+  CAM_HEIGHT: 13,
+  CAM_BACK: 8.5,
+  CAM_LERP: 5.5,
+
+  // Perf
+  MAX_PARTICLES: 400,
+  MAX_PROJECTILES: 120,
+};
